@@ -1,0 +1,5 @@
+train: C:/Users/Taiyba/Downloads/object_detection_dataset/train/images
+val: C:/Users/Taiyba/Downloads/object_detection_dataset/valid/images
+
+nc: 2
+names: ["bird", "drone"]
